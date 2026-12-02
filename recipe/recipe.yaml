@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.3.0"
+  version: "0.4.0"
 
 package:
   name: xorq-datafusion
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/x/xorq-datafusion/xorq_datafusion-${{ version }}.tar.gz
-  sha256: cfb18ff30f0a4f71e0389cefd57d3219730b1e2119611b698faba1cdd9d020fd
+  sha256: 630b322cf3a0357854cf701c83f12ecf43cf1d771a95ec8985f88965358574cc
   patches:
     # Upstream caps pyarrow at <22 defensively; conda-forge's global pyarrow
     # pin already constrains the ABI, and pyarrow 22/23/24 are out and
